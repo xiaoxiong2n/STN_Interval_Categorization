@@ -1,7 +1,7 @@
 # STN population dynamics: linear and bistable model comparison
 
 Minimal analysis and figure-reproduction code for **Extended Data Fig. 4
-(Response Fig. 17)** and **Supplementary Response Fig. 1**. The models are
+(Response Fig. 17)** and **Response Fig. 18**. The models are
 **Linear**, **Auto-Bistable** (autonomous), and **Driven-Bistable** (interval driven).
 
 ## Install and run
