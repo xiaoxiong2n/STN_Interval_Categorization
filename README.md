@@ -1,7 +1,7 @@
 # STN_Interval_Categorization
 
 This repository contains the analysis and modeling code for the study **“A subthalamic neural substrate for pacemaker–accumulator timing.”**  
-It includes MATLAB scripts for behavioral and neural data analysis, and Python scripts for computational modeling of the pacemaker–accumulator model and reward-prediction error model.
+It includes MATLAB scripts for behavioral and neural data analysis, and Python scripts for model comparision, computational modeling of the pacemaker–accumulator model and reward-prediction error model.
 
 ---
 
