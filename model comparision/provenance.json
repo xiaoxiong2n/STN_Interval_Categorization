@@ -1,0 +1,110 @@
+{
+  "core_full_cue_mask": {
+    "module": "pc12_common",
+    "symbol": "full_cue_mask"
+  },
+  "fit_collect_pre_and_cue_samples": {
+    "module": "fit_pooled_pca_alternative_bistable_models",
+    "symbol": "collect_pre_and_cue_samples"
+  },
+  "core_rotation_matrix": {
+    "module": "pc12_common",
+    "symbol": "rotation_matrix"
+  },
+  "core_to_eta": {
+    "module": "pc12_common",
+    "symbol": "to_eta"
+  },
+  "core_dx_world_from_eta_increment": {
+    "module": "pc12_common",
+    "symbol": "dx_world_from_eta_increment"
+  },
+  "core_predict_next_bistable_standard": {
+    "module": "pc12_common",
+    "symbol": "predict_next_bistable_standard"
+  },
+  "fit_predict_alternative": {
+    "module": "fit_pooled_pca_alternative_bistable_models",
+    "symbol": "predict_alternative"
+  },
+  "core_dilate_boolean_mask": {
+    "module": "pc12_common",
+    "symbol": "dilate_boolean_mask"
+  },
+  "core_build_occupied_support_grid": {
+    "module": "pc12_common",
+    "symbol": "build_occupied_support_grid"
+  },
+  "constraint_occupied_support_centers": {
+    "module": "run_constrained_bistable_comparison",
+    "symbol": "occupied_support_centers"
+  },
+  "comparison_predict_next_bistable_autonomous": {
+    "module": "comparison_common",
+    "symbol": "predict_next_bistable_autonomous"
+  },
+  "core_bistable_zero_input_points": {
+    "module": "pc12_common",
+    "symbol": "bistable_zero_input_points"
+  },
+  "constraint_ConstrainedBistableProblem": {
+    "module": "run_constrained_bistable_comparison",
+    "symbol": "ConstrainedBistableProblem"
+  },
+  "fit_AlternativeBistableProblem": {
+    "module": "fit_pooled_pca_alternative_bistable_models",
+    "symbol": "AlternativeBistableProblem"
+  },
+  "fit_axis_angle_degrees": {
+    "module": "fit_pooled_pca_alternative_bistable_models",
+    "symbol": "axis_angle_degrees"
+  },
+  "fit_OriginalGeometryProblem": {
+    "module": "fit_pooled_pca_alternative_bistable_models",
+    "symbol": "OriginalGeometryProblem"
+  },
+  "fit_threshold_kwargs": {
+    "module": "fit_pooled_pca_alternative_bistable_models",
+    "symbol": "threshold_kwargs"
+  },
+  "fit_bounds_for": {
+    "module": "fit_pooled_pca_alternative_bistable_models",
+    "symbol": "bounds_for"
+  },
+  "core_points_on_occupied_support": {
+    "module": "pc12_common",
+    "symbol": "points_on_occupied_support"
+  },
+  "constraint_augment_model": {
+    "module": "run_constrained_bistable_comparison",
+    "symbol": "augment_model"
+  },
+  "fit_optimize_problem": {
+    "module": "fit_pooled_pca_alternative_bistable_models",
+    "symbol": "optimize_problem"
+  },
+  "fit_fit_original_geometry": {
+    "module": "fit_pooled_pca_alternative_bistable_models",
+    "symbol": "fit_original_geometry"
+  },
+  "fit_information_metrics": {
+    "module": "fit_pooled_pca_alternative_bistable_models",
+    "symbol": "information_metrics"
+  },
+  "core_fit_linear_qtick_model": {
+    "module": "pc12_common",
+    "symbol": "fit_linear_qtick_model"
+  },
+  "core_predict_next_linear_qtick": {
+    "module": "pc12_common",
+    "symbol": "predict_next_linear_qtick"
+  },
+  "fit_linear_metrics": {
+    "module": "fit_pooled_pca_alternative_bistable_models",
+    "symbol": "linear_metrics"
+  },
+  "fit_json_default": {
+    "module": "fit_pooled_pca_alternative_bistable_models",
+    "symbol": "json_default"
+  }
+}

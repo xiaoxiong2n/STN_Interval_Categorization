@@ -1,0 +1,211 @@
+{
+  "Linear": {
+    "model": {
+      "kind": "linear_qtick",
+      "A": [
+        [
+          0.9554483740468586,
+          0.011947750141510394
+        ],
+        [
+          0.006095121987605525,
+          0.960682552284913
+        ]
+      ],
+      "b_tick": [
+        7.9368372842499495,
+        2.7791711347718024
+      ],
+      "c": [
+        0.0,
+        0.0
+      ],
+      "has_intercept": false
+    },
+    "metrics": {
+      "field_rss": 2903510.433863069,
+      "field_bic": 91747.68799059013,
+      "field_r2": 0.05418607007330278,
+      "n_field_observations": 18044,
+      "innovation_variance": 160.91279283213638,
+      "dynamical_parameter_count": 6,
+      "noise_parameter_count": 1,
+      "bic_parameter_count": 7,
+      "parameter_count": 7
+    }
+  },
+  "Driven-Bistable": {
+    "model": {
+      "center": [
+        200.9683242821268,
+        114.57828111999493
+      ],
+      "phi": 2.1924895698805673,
+      "x_left": -34.031358482202215,
+      "x_sep": 0.0,
+      "x_right": 12.58060501943214,
+      "k": 8.89231528163214e-06,
+      "lam": 0.03419262366904652,
+      "m": -0.2425032556423816,
+      "beta1": -0.22348677333374176,
+      "beta2": -7.263233044818257,
+      "kind": "bistable_cue_driven_cue_on_parameterized",
+      "cue_driven": true,
+      "fixed_point_reference": "cue_on_effective_field",
+      "coordinate_gauge": "saddle_origin_x_sep_zero",
+      "eta_support_min": -136.59652748486766,
+      "eta_support_max": 115.01557290839816,
+      "support_span": 251.61210039326582,
+      "gap_left": 34.031358482202215,
+      "gap_right": 12.58060501943214,
+      "min_gap_frac": 0.04999999999908132,
+      "k_span2": 0.5629604675340578,
+      "zero_input_points": [
+        [
+          214.08003195949632,
+          82.10792863458721
+        ],
+        [
+          200.9683242821268,
+          114.57828111999493
+        ],
+        [
+          196.12122963835847,
+          126.58181837738321
+        ]
+      ],
+      "zero_input_points_on_support": [
+        true,
+        true,
+        true
+      ],
+      "meaningful_zero_input_bistable": true,
+      "strict_bistable_candidate": true,
+      "constrained_fit": true,
+      "cue_on_fixed_points": [
+        [
+          214.08003195949632,
+          82.10792863458721
+        ],
+        [
+          200.9683242821268,
+          114.57828111999493
+        ],
+        [
+          196.12122963835847,
+          126.58181837738321
+        ]
+      ],
+      "cue_drive_eta": [
+        -0.22348677333374176,
+        -7.263233044818257
+      ],
+      "cue_drive_world": [
+        6.034396088911018,
+        4.048526206328722
+      ],
+      "parameter_count": 10,
+      "dynamical_parameter_count": 10,
+      "noise_parameter_count": 1,
+      "bic_parameter_count": 11
+    },
+    "metrics": {
+      "field_rss": 2911654.128774247,
+      "field_bic": 91837.4287920693,
+      "field_r2": 0.051533274340856416,
+      "n_field_observations": 18044,
+      "innovation_variance": 161.36411709012674,
+      "dynamical_parameter_count": 10,
+      "noise_parameter_count": 1,
+      "bic_parameter_count": 11,
+      "parameter_count": 11
+    }
+  },
+  "Auto-Bistable": {
+    "model": {
+      "center": [
+        257.40669753437845,
+        162.18919059461288
+      ],
+      "phi": -0.8769996840837967,
+      "x_left": -12.168822571676685,
+      "x_sep": 0.0,
+      "x_right": 18.44393863928081,
+      "k": 8.649904958367977e-06,
+      "lam": 0.01382931691369004,
+      "m": 1.658390041724819,
+      "beta1": 0.0,
+      "beta2": 0.0,
+      "kind": "bistable_autonomous",
+      "cue_driven": false,
+      "fixed_point_reference": "cue_on_effective_field",
+      "coordinate_gauge": "saddle_origin_x_sep_zero",
+      "eta_support_min": -116.91341974087202,
+      "eta_support_max": 126.46303169239663,
+      "support_span": 243.37645143326864,
+      "gap_left": 12.168822571676685,
+      "gap_right": 18.44393863928081,
+      "min_gap_frac": 0.05000000000005445,
+      "k_span2": 0.5123520105057863,
+      "zero_input_points": [
+        [
+          234.10984695244537,
+          158.64013458358326
+        ],
+        [
+          257.40669753437845,
+          162.18919059461288
+        ],
+        [
+          292.7170720665681,
+          167.5683939570777
+        ]
+      ],
+      "zero_input_points_on_support": [
+        true,
+        true,
+        false
+      ],
+      "meaningful_zero_input_bistable": false,
+      "strict_bistable_candidate": true,
+      "constrained_fit": true,
+      "cue_on_fixed_points": [
+        [
+          234.10984695244537,
+          158.64013458358326
+        ],
+        [
+          257.40669753437845,
+          162.18919059461288
+        ],
+        [
+          292.7170720665681,
+          167.5683939570777
+        ]
+      ],
+      "cue_drive_eta": [
+        0.0,
+        0.0
+      ],
+      "cue_drive_world": [
+        0.0,
+        0.0
+      ],
+      "parameter_count": 8,
+      "dynamical_parameter_count": 8,
+      "noise_parameter_count": 1,
+      "bic_parameter_count": 9
+    },
+    "metrics": {
+      "field_rss": 2973175.491017528,
+      "field_bic": 92195.11365166605,
+      "field_r2": 0.03149278792857113,
+      "n_field_observations": 18044,
+      "innovation_variance": 164.77363616811837,
+      "dynamical_parameter_count": 8,
+      "noise_parameter_count": 1,
+      "bic_parameter_count": 9,
+      "parameter_count": 9
+    }
+  }
+}

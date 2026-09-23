@@ -1,0 +1,155 @@
+{
+  "Driven-Bistable": {
+    "center": [
+      -237.97821605063643,
+      1201.6028882544977
+    ],
+    "phi": 2.1924895698805673,
+    "x_left": -1173.314466079942,
+    "x_sep": -1139.2831075977397,
+    "x_right": -1126.7025025783075,
+    "k": 8.892315281632138e-06,
+    "lam": 0.03419262366904652,
+    "m": -0.2425032556423816,
+    "beta1": -0.2234886013282035,
+    "beta2": -7.263239744000693,
+    "kind": "bistable_cue_driven_cue_on_parameterized",
+    "cue_driven": true,
+    "fixed_point_reference": "cue_on_effective_field",
+    "eta_support_min": -1275.8796350826074,
+    "eta_support_max": -1024.2675346893416,
+    "support_span": 251.6121003932658,
+    "gap_left": 34.03135848220222,
+    "gap_right": 12.580605019432141,
+    "min_gap_frac": 0.049999999999081335,
+    "k_span2": 0.5629604675340577,
+    "zero_input_points": [
+      [
+        214.0800319594963,
+        82.10792863458732
+      ],
+      [
+        200.96832428212673,
+        114.57828111999493
+      ],
+      [
+        196.1212296383584,
+        126.58181837738312
+      ]
+    ],
+    "zero_input_points_on_support": [
+      true,
+      true,
+      true
+    ],
+    "meaningful_zero_input_bistable": true,
+    "strict_bistable_candidate": true,
+    "constrained_fit": true,
+    "cue_on_fixed_points": [
+      [
+        214.0800319594963,
+        82.10792863458732
+      ],
+      [
+        200.96832428212673,
+        114.57828111999493
+      ],
+      [
+        196.1212296383584,
+        126.58181837738312
+      ]
+    ],
+    "cue_drive_eta": [
+      -0.2234886013282035,
+      -7.263239744000693
+    ],
+    "cue_drive_world": [
+      6.034402599279264,
+      4.048528622051046
+    ],
+    "parameter_count": 11,
+    "dynamical_parameter_count": 11,
+    "noise_parameter_count": 1,
+    "bic_parameter_count": 12
+  },
+  "Auto-Bistable": {
+    "center": [
+      204.73760735975327,
+      154.16536306704202
+    ],
+    "phi": 5.406185753649738,
+    "x_left": 15.34207833992387,
+    "x_sep": 27.510901167064787,
+    "x_right": 45.95485064972986,
+    "k": 8.64991231648803e-06,
+    "lam": 0.013829340273773635,
+    "m": 1.658397441962799,
+    "beta1": 0.0,
+    "beta2": 0.0,
+    "kind": "bistable_autonomous",
+    "cue_driven": false,
+    "fixed_point_reference": "cue_on_effective_field",
+    "eta_support_min": -89.40252146236071,
+    "eta_support_max": 153.97393508044487,
+    "support_span": 243.37645654280558,
+    "gap_left": 12.168822827140918,
+    "gap_right": 18.443949482665076,
+    "min_gap_frac": 0.050000000000002626,
+    "k_span2": 0.5123524678557086,
+    "zero_input_points": [
+      [
+        234.1096488769063,
+        158.6399804893376
+      ],
+      [
+        257.4065687188263,
+        162.1890972012148
+      ],
+      [
+        292.71706824452485,
+        167.56839561584422
+      ]
+    ],
+    "zero_input_points_on_support": [
+      true,
+      true,
+      false
+    ],
+    "meaningful_zero_input_bistable": false,
+    "strict_bistable_candidate": true,
+    "constrained_fit": true,
+    "cue_on_fixed_points": [
+      [
+        234.1096488769063,
+        158.6399804893376
+      ],
+      [
+        257.4065687188263,
+        162.1890972012148
+      ],
+      [
+        292.71706824452485,
+        167.56839561584422
+      ]
+    ],
+    "cue_drive_eta": [
+      0.0,
+      0.0
+    ],
+    "cue_drive_world": [
+      0.0,
+      0.0
+    ],
+    "parameter_count": 9,
+    "dynamical_parameter_count": 9,
+    "noise_parameter_count": 1,
+    "bic_parameter_count": 10
+  },
+  "thresholds": {
+    "min_gap_frac": 0.05,
+    "min_strength": 0.15,
+    "min_stability": 0.001,
+    "min_coverage": 0.05,
+    "support_radius_cells": 0.8
+  }
+}
